@@ -1,0 +1,6 @@
+{
+  "name": "Gestion Réussite",
+  "description": "Application mobile-first de révision pour les étudiants en DUT1 Gestion : fiches synthétiques, quiz corrigés, exercices de calcul et suivi des progrès.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
